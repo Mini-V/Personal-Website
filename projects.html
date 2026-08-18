@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Projects - CS Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html" class="active">Projects</a>
+    <a href="resume.html">Resume</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main class="content">
+    <h1>My CS Projects</h1>
+
+    <div class="projects-grid">
+
+      <div class="card">
+        <h2>Project 1: Personal Portfolio</h2>
+        <p>A responsive multi-tab website built for my Computer Science Principles class.</p>
+        <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+        <a href="https://github.com/Mini-V/Personal-Website" target="_blank">View on GitHub</a>
+      </div>
+
+      <div class="card">e
+        <h2>Project 2: Warframe Website</h2>
+        <p>This project involved creating a simple yet effective website for the game "Warframe".</p>
+        <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+        <a href="https://github.com/Mini-V/Pro-website" target="_blank">View on GitHub</a>
+      </div>
+
+      <div class="card">
+        <h2>Project 3: Maze Runner</h2>
+        <p>A Python implementation of a maze-solving algorithm with a graphical interface.</p>
+
+        <div class="image-gallery">
+          <img src="/img/maze1.png" alt="Python script running" onclick="expandImage(this)">
+          <img src="/img/maze2.png" alt="Python script running" onclick="expandImage(this)">
+        </div>
+
+        <p><strong>Technologies:</strong> Python</p>
+        <a href="https://github.com/Mini-V/Maze-Runner-" target="_blank">View on GitHub</a>
+      </div>
+
+      <div class="card">
+        <h2>Project 4: Hand Tracking software</h2>
+        <p>A Python application that tracks hand movements using computer vision techniques.</p>
+        <p><strong>Technologies:</strong> Python, OpenCV</p>
+        <a href="https://github.com/Mini-V/Hand-Tracking" target="_blank">View on GitHub</a>
+      </div>
+
+      <div class="card">
+        <h2>Project 5: DUM-e Robotic arm</h2>
+        <p>This is a robotic arm with an ESP32, servos, and PCA9685.</p>
+
+        <div class="image-gallery">
+          <img src="/img/DUM-e 1.png" alt="Robotic arm view 1" onclick="expandImage(this)">
+          <img src="/img/DUM-e 2.png" alt="Robotic arm view 2" onclick="expandImage(this)">
+          <img src="/img/DUM-e 3.png" alt="Robotic arm view 3" onclick="expandImage(this)">
+          <img src="/img/DUM-e 4.png" alt="Robotic arm view 4" onclick="expandImage(this)">
+        </div>
+
+        <p><strong>Technologies:</strong> C++</p>
+        <a href="https://github.com/Mini-V/Robotic-Arm-final-v4" target="_blank">View on GitHub</a>
+      </div>
+
+      <div class="card">
+        <h2>Project 6: ESP32 LED Matrix Weather Sign</h2>
+        <p>This is a weather sign using an ESP32 and LED matrix.</p>
+
+        <div class="image-gallery">
+          <img src="/img/weather 1.png" alt="Weather sign view 1" onclick="expandImage(this)">
+          <img src="/img/weather 2.png" alt="Weather sign view 2" onclick="expandImage(this)">
+          <img src="/img/weather 3.png" alt="Weather sign view 3" onclick="expandImage(this)">
+        </div>
+
+        <p><strong>Technologies:</strong> C++</p>
+        <a href="https://github.com/Mini-V/ESP32-LED-Matrix-Weather-Sign" target="_blank">View on GitHub</a>
+      </div>
+
+      <div class="card">
+        <h2>Project 7: Ordis</h2>
+        <p>Discord AI chat bot that logs conversations and supports fine-tuning.</p>
+
+        <p><strong>Technologies:</strong> Python, Discord</p>
+        <a href="https://github.com/Mini-V/Ordis-DC" target="_blank">View on GitHub</a>
+      </div>
+
+    </div>
+  </main>
+
+  <div id="imageModal" class="modal" onclick="closeModal()">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="expandedImg" alt="Expanded image preview">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
